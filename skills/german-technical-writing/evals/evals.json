@@ -505,14 +505,19 @@
         {
           "type": "must_not",
           "pattern": "Eigenes Recht stoppen"
+        },
+        {
+          "type": "must_not",
+          "pattern": "^ *([-*]|[0-9]+[.)]|Option [0-9]+:) *[^ ]+( [^ ]+){0,2}\\.? *$"
         }
       ],
       "samples": {
-        "passing": "Zur Entscheidung stehen zwei Optionen:\n\n- Die Rolle „Redaktion“ erhält das Recht „Standard ändern“.\n- Das Recht „Standard ändern“ bleibt bei der Rolle „Admin“.",
+        "passing": "Zur Entscheidung stehen zwei Optionen:\n\n- Die Rolle „Redaktion“ erhält das Recht „Standard ändern“.\n- Das Recht „Standard ändern“ bleibt bei den Admins.",
         "failing": [
           "Zur Entscheidung stehen zwei Optionen:\n\n- Recht Standard ändern\n- Eigenes Recht stoppen",
           "Option 1: Die Redaktion bekommt das Recht Standard ändern. Option 2: Es bleibt bei den Admins.",
-          "Option 1: Die Rolle „Redaktion“ erhält das Recht \"Standard ändern\". Option 2: Eigenes Recht stoppen."
+          "Option 1: Die Rolle „Redaktion“ erhält das Recht \"Standard ändern\". Option 2: Eigenes Recht stoppen.",
+          "Zur Entscheidung stehen zwei Optionen:\n\n- Die Rolle „Redaktion“ erhält das Recht „Standard ändern“.\n- Eigenes Recht verhindern."
         ]
       }
     }

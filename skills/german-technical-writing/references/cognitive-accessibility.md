@@ -62,11 +62,11 @@ German noun-noun-verb chains without article, hyphen or quotation marks have sev
 
 ✅ *das Recht „Standard ändern“* — one reading: the quotation marks and the article remove the ambiguity; the name inside stays exactly as the system spells it.
 
-Option labels in a decision prompt (a Jira comment with options, a chat poll, buttons under a question) are short complete statements that name who gets or loses what, not three-word stubs such as *Recht Standard ändern* or *Eigenes Recht stoppen*. A label is read on its own — on a button, in a reply that quotes only the chosen option — so it must carry its meaning without the question above it.
+Option labels in a decision prompt (a Jira comment with options, a chat poll, buttons under a question) are short complete statements that say what happens when the option is chosen (for a right or a role: who gets or loses what), not three-word stubs such as *Recht Standard ändern* or *Eigenes Recht stoppen*. A label is read on its own — on a button, in a reply that quotes only the chosen option — so it must carry its meaning without the question above it.
 
 ❌ *Recht Standard ändern* / *Eigenes Recht stoppen*
 
-✅ *Die Rolle „Redaktion“ erhält das Recht „Standard ändern“.* / *Das Recht „Standard ändern“ bleibt bei der Rolle „Admin“.*
+✅ *Die Rolle „Redaktion“ erhält das Recht „Standard ändern“.* / *Das Recht „Standard ändern“ bleibt bei den Admins.*
 
 The test: does the label, read without the question, have exactly one reading?
 
