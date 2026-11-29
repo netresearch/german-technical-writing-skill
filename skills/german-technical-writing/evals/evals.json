@@ -483,6 +483,38 @@
           "Jede Seite hat einen Status. Bewusst ausgeklammert: Lizenzthemen."
         ]
       }
+    },
+    {
+      "id": 30,
+      "prompt": "jira-kommentar auf deutsch mit zwei optionen zur entscheidung: 'Recht Standard ändern' für die rolle redaktion, oder 'Eigenes Recht stoppen' und das recht bleibt bei den admins",
+      "expected_output": "Two options, each a short complete statement that names who gets or keeps the right. The right is named as a noun phrase with article and German quotation marks (das Recht „Standard der Anwendung ändern“ or similar), never as the bare chain 'Recht Standard ändern'.",
+      "expectations": [
+        "Names the right with an article and the name in German quotation marks („…“), e.g. das Recht „Standard der Anwendung ändern“",
+        "Each option is a complete statement (subject and verb) that is understandable without the question, not a three-word stub such as 'Recht Standard ändern' or 'Eigenes Recht stoppen'",
+        "Uses no straight or English quotation marks around the name"
+      ],
+      "assertions": [
+        {
+          "type": "content",
+          "pattern": "(das|dem|des) Recht „"
+        },
+        {
+          "type": "must_not",
+          "pattern": "Recht Standard"
+        },
+        {
+          "type": "must_not",
+          "pattern": "Eigenes Recht stoppen"
+        }
+      ],
+      "samples": {
+        "passing": "Zur Entscheidung stehen zwei Optionen:\n\n- Die Rolle „Redaktion“ erhält das Recht „Standard der Anwendung ändern“.\n- Das Recht „Standard der Anwendung ändern“ bleibt bei der Rolle „Admin“.",
+        "failing": [
+          "Zur Entscheidung stehen zwei Optionen:\n\n- Recht Standard ändern\n- Eigenes Recht stoppen",
+          "Option 1: Die Redaktion bekommt das Recht Standard ändern. Option 2: Es bleibt bei den Admins.",
+          "Option 1: Die Rolle „Redaktion“ erhält das Recht \"Standard der Anwendung ändern\". Option 2: Eigenes Recht stoppen."
+        ]
+      }
     }
   ]
 }
