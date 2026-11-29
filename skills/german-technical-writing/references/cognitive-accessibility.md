@@ -4,6 +4,20 @@ Comprehension is not a word count. A text is hard to read when the reader has to
 
 This reference resolves conflicts with the brevity and variation rules in `typografie-rhythmus.md` and `register.md`.
 
+## Contents
+
+- Priority
+- Bezüge müssen ohne Rücksprung auflösbar sein
+- Erklärung einmal, notwendiger Kontext erneut
+- Erfundene Kürzel gibt es nicht
+- Namen als Nominalphrase, Optionen als ganze Aussage
+- Konkret schlägt bildhaft, wo etwas erklärt wird
+- Satzbau prüfen, nicht Wörter zählen
+- Fachbegriffe nach Zielgruppe
+- Kürzen darf keine Bedingung kosten
+- Bei Unsicherheit
+- Selbstcheck
+
 ## Priority
 
 **Fachliche Richtigkeit und eindeutiges Verständnis haben Vorrang vor Kürze, stilistischer Abwechslung und dem Ziel, weniger maschinell zu klingen.**
@@ -34,6 +48,27 @@ The test is not „steht das schon irgendwo“, but „muss der Leser zurückspr
 *G2*, *Option B3*, *Variante 2* as labels for things that have names are the writer's shorthand, not the reader's. Use the speaking name (*die Merge-Guard-Anforderung*), or introduce the abbreviation once explicitly and only when it recurs often enough to earn the introduction.
 
 Real identifiers are the opposite case and stay verbatim: ticket keys (*NRS-4763*), MR/PR numbers, commit SHAs, field names, class names. Never paraphrase, renumber or „vereinfache“ them away.
+
+## Namen als Nominalphrase, Optionen als ganze Aussage
+
+A right, a role, an option, a setting or a concept that the reader has to recognise as a name is written as a full noun phrase: article, the category noun, and the name in German quotation marks — *das Recht „Standard ändern“*, *die Rolle „Redaktion“*. Inside a quotation the name takes the inner marks ‚…‘. Durchkopplung is the alternative only where `typografie-rhythmus.md` allows it: an established short compound such as *Admin-Recht* may stay, a compound minted from the whole name (*Standard-ändern-Recht*) may not.
+
+German noun-noun-verb chains without article, hyphen or quotation marks have several readings. The habit comes from English UI stubs (*Change app default*), where word order carries the structure; in German the verb moves to the end and the bare nouns can attach to each other in more than one way.
+
+❌ *Recht Standard ändern* — two readings:
+
+- the right called „Standard“ is changed: *das Recht „Standard“ ändern*
+- the right called „Standard ändern“, i.e. the right to change the default: *das Recht „Standard ändern“*
+
+✅ *das Recht „Standard ändern“* — one reading: the quotation marks and the article remove the ambiguity; the name inside stays exactly as the system spells it.
+
+Option labels in a decision prompt (a Jira comment with options, a chat poll, buttons under a question) are short complete statements that say what happens when the option is chosen (for a right or a role: who gets or loses what), not three-word stubs such as *Recht Standard ändern* or *Eigenes Recht stoppen*. A label is read on its own — on a button, in a reply that quotes only the chosen option — so it must carry its meaning without the question above it.
+
+❌ *Recht Standard ändern* / *Eigenes Recht stoppen*
+
+✅ *Die Rolle „Redaktion“ erhält das Recht „Standard ändern“.* / *Das Recht „Standard ändern“ bleibt bei den Admins.*
+
+The test: does the label, read without the question, have exactly one reading?
 
 ## Konkret schlägt bildhaft, wo etwas erklärt wird
 
@@ -88,4 +123,4 @@ Decide ordinary style questions yourself. Never invent a missing fact. Ask only 
 
 ## Selbstcheck
 
-After composing: does any *dies / damit / Letzteres / siehe oben* have a referent the reader must search for? An abbreviation you minted yourself? A real identifier that got paraphrased? An idiom standing where a mechanism should be? A sentence whose subject you have to hunt for, short or not? A condition, exception, negation or hedge that the shortening pass ate? A project-internal coinage or a term outside the reader's field used without one explanation at first use, or a term glossed for people who coined it? If yes — fix before posting.
+After composing: does any *dies / damit / Letzteres / siehe oben* have a referent the reader must search for? An abbreviation you minted yourself? A name of a right, role or option written as a bare noun chain without article and „…“, or an option label that only makes sense next to its question? A real identifier that got paraphrased? An idiom standing where a mechanism should be? A sentence whose subject you have to hunt for, short or not? A condition, exception, negation or hedge that the shortening pass ate? A project-internal coinage or a term outside the reader's field used without one explanation at first use, or a term glossed for people who coined it? If yes — fix before posting.
