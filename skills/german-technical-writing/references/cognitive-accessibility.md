@@ -51,7 +51,7 @@ Real identifiers are the opposite case and stay verbatim: ticket keys (*NRS-4763
 
 ## Namen als Nominalphrase, Optionen als ganze Aussage
 
-A right, a role, an option, a setting or a concept that the reader has to recognise as a name is written as a full noun phrase: article, the category noun, and the name in German quotation marks — *das Recht „Standard der Anwendung ändern“*, *die Rolle „Redaktion“*. Inside a quotation the name takes the inner marks ‚…‘. Durchkopplung is the alternative only where `typografie-rhythmus.md` allows it: an established short compound such as *Admin-Recht* may stay, a compound minted from the whole name (*Standard-der-Anwendung-ändern-Recht*) may not.
+A right, a role, an option, a setting or a concept that the reader has to recognise as a name is written as a full noun phrase: article, the category noun, and the name in German quotation marks — *das Recht „Standard ändern“*, *die Rolle „Redaktion“*. Inside a quotation the name takes the inner marks ‚…‘. Durchkopplung is the alternative only where `typografie-rhythmus.md` allows it: an established short compound such as *Admin-Recht* may stay, a compound minted from the whole name (*Standard-ändern-Recht*) may not.
 
 German noun-noun-verb chains without article, hyphen or quotation marks have several readings. The habit comes from English UI stubs (*Change app default*), where word order carries the structure; in German the verb moves to the end and the bare nouns can attach to each other in more than one way.
 
@@ -60,13 +60,13 @@ German noun-noun-verb chains without article, hyphen or quotation marks have sev
 - the right called „Standard“ is changed: *das Recht „Standard“ ändern*
 - the right called „Standard ändern“, i.e. the right to change the default: *das Recht „Standard ändern“*
 
-✅ *das Recht „Standard der Anwendung ändern“* — one reading: the name is delimited, the article marks it as a right.
+✅ *das Recht „Standard ändern“* — one reading: the quotation marks and the article remove the ambiguity; the name inside stays exactly as the system spells it.
 
 Option labels in a decision prompt (a Jira comment with options, a chat poll, buttons under a question) are short complete statements that name who gets or loses what, not three-word stubs such as *Recht Standard ändern* or *Eigenes Recht stoppen*. A label is read on its own — on a button, in a reply that quotes only the chosen option — so it must carry its meaning without the question above it.
 
 ❌ *Recht Standard ändern* / *Eigenes Recht stoppen*
 
-✅ *Die Rolle „Redaktion“ erhält das Recht „Standard der Anwendung ändern“.* / *Das Recht „Standard der Anwendung ändern“ bleibt bei der Rolle „Admin“.*
+✅ *Die Rolle „Redaktion“ erhält das Recht „Standard ändern“.* / *Das Recht „Standard ändern“ bleibt bei der Rolle „Admin“.*
 
 The test: does the label, read without the question, have exactly one reading?
 
