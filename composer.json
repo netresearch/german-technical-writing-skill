@@ -1,12 +1,12 @@
 {
     "name": "netresearch/german-technical-writing-skill",
-    "description": "Netresearch AI skill for natural German technical register in Jira comments and descriptions, internal German-language documentation, and team-chat messages",
+    "description": "Lufox AI skill for natural German technical register in Jira comments and descriptions, internal German-language documentation, and team-chat messages",
     "type": "ai-agent-skill",
     "license": "(MIT AND CC-BY-SA-4.0)",
     "authors": [
         {
-            "name": "Netresearch DTT GmbH",
-            "homepage": "https://www.netresearch.de/",
+            "name": "Lufox Digital GmbH",
+            "homepage": "https://www.lufox.de/",
             "role": "Manufacturer"
         }
     ],
