@@ -29,7 +29,7 @@ This is an **Agent Skill** following the [open standard](https://agentskills.io)
 
 ### Marketplace (Recommended)
 
-Add the [Netresearch marketplace](https://github.com/netresearch/claude-code-marketplace) once, then browse and install skills:
+Add the [Lufox marketplace](https://github.com/netresearch/claude-code-marketplace) once, then browse and install skills:
 
 ```bash
 # Claude Code
@@ -167,7 +167,7 @@ A new eval, or an eval whose assertions change, needs `samples.passing`: in pull
 
 ## Governance and policies
 
-This repository follows the Netresearch organisation policies:
+This repository follows the Lufox organisation policies:
 
 - [Governance](https://github.com/netresearch/.github/blob/main/GOVERNANCE.md): who owns and maintains the project, the roles, how decisions and disputes are settled.
 - [Roadmap](https://github.com/netresearch/.github/blob/main/ROADMAP.md): planned and excluded work for the coming year.
@@ -183,3 +183,5 @@ The security assurance case (requirements, trust boundaries, threats and counter
 
 - **Code** (`composer.json`, `plugin.json`, configs): [MIT](LICENSE-MIT)
 - **Prose** (`SKILL.md`, references, README): [CC-BY-SA-4.0](LICENSE-CC-BY-SA-4.0)
+
+Copyright (c) 2026 [Lufox Digital GmbH](https://www.lufox.de/)
