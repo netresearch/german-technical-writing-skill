@@ -17,8 +17,8 @@
         "ai-agent-skill": "skills/german-technical-writing/SKILL.md"
     },
     "support": {
-        "issues": "https://github.com/netresearch/german-technical-writing-skill/issues",
-        "source": "https://github.com/netresearch/german-technical-writing-skill",
-        "security": "https://github.com/netresearch/german-technical-writing-skill/security"
+        "issues": "https://github.com/lufox-digital/german-technical-writing-skill/issues",
+        "source": "https://github.com/lufox-digital/german-technical-writing-skill",
+        "security": "https://github.com/lufox-digital/german-technical-writing-skill/security"
     }
 }

@@ -6,7 +6,7 @@ compatibility: "Language-only skill. No runtime dependencies."
 metadata:
   author: Lufox Digital GmbH
   version: "1.6.2"
-  repository: https://github.com/netresearch/german-technical-writing-skill
+  repository: https://github.com/lufox-digital/german-technical-writing-skill
 allowed-tools: Read
 ---
 
