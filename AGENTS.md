@@ -28,7 +28,7 @@ Natural German technical register for Jira comments, internal German docs, and t
 
 Skill triggers for German prose ≥ 1 sentence in German-audience artifacts: Jira tickets and comments, internal German wiki/spec/RFC pages, team-chat (Slack/Matrix/Teams) to German-speaking colleagues.
 
-**Out of scope:** commit messages, MR/PR descriptions, and release notes are all written in English at Netresearch and most agencies delivering customer projects, regardless of the team's native language.
+**Out of scope:** commit messages, MR/PR descriptions, and release notes are all written in English at Lufox and most agencies delivering customer projects, regardless of the team's native language.
 
 ## Extending
 

@@ -29,11 +29,11 @@ This is an **Agent Skill** following the [open standard](https://agentskills.io)
 
 ### Marketplace (Recommended)
 
-Add the [Lufox marketplace](https://github.com/netresearch/claude-code-marketplace) once, then browse and install skills:
+Add the [Lufox marketplace](https://github.com/lufox-digital/claude-code-marketplace) once, then browse and install skills:
 
 ```bash
 # Claude Code
-/plugin marketplace add netresearch/claude-code-marketplace
+/plugin marketplace add lufox-digital/claude-code-marketplace
 /plugin install german-technical-writing@netresearch-claude-code-marketplace
 ```
 
@@ -43,7 +43,7 @@ Since Claude Code 2.1.157 a plugin directory under your personal skills director
 
 ```bash
 mkdir -p ~/.claude/skills
-git clone https://github.com/netresearch/german-technical-writing-skill.git \
+git clone https://github.com/lufox-digital/german-technical-writing-skill.git \
   ~/.claude/skills/german-technical-writing
 ```
 
@@ -54,17 +54,17 @@ It loads as `german-technical-writing@skills-dir` on the next session. Update wi
 Install with any [Agent Skills](https://agentskills.io)-compatible agent:
 
 ```bash
-npx skills add https://github.com/netresearch/german-technical-writing-skill --skill german-technical-writing
+npx skills add https://github.com/lufox-digital/german-technical-writing-skill --skill german-technical-writing
 ```
 
 ### Download Release
 
-Download the [latest release](https://github.com/netresearch/german-technical-writing-skill/releases/latest) and extract to your agent's skills directory.
+Download the [latest release](https://github.com/lufox-digital/german-technical-writing-skill/releases/latest) and extract to your agent's skills directory.
 
 ### Git Clone
 
 ```bash
-git clone https://github.com/netresearch/german-technical-writing-skill.git
+git clone https://github.com/lufox-digital/german-technical-writing-skill.git
 ```
 
 ### Composer (PHP Projects)
@@ -73,7 +73,7 @@ git clone https://github.com/netresearch/german-technical-writing-skill.git
 composer require netresearch/german-technical-writing-skill
 ```
 
-Requires [netresearch/composer-agent-skill-plugin](https://github.com/netresearch/composer-agent-skill-plugin).
+Requires [netresearch/composer-agent-skill-plugin](https://github.com/lufox-digital/composer-agent-skill-plugin).
 
 ### npm (Node Projects)
 
@@ -83,7 +83,7 @@ npm install --save-dev \
   github:netresearch/german-technical-writing-skill
 ```
 
-Requires [@netresearch/agent-skill-coordinator](https://github.com/netresearch/node-agent-skill-coordinator), which discovers the skill in `node_modules` and registers it in `AGENTS.md` via a `postinstall` hook. For pnpm, also allowlist the coordinator's postinstall:
+Requires [@netresearch/agent-skill-coordinator](https://github.com/lufox-digital/node-agent-skill-coordinator), which discovers the skill in `node_modules` and registers it in `AGENTS.md` via a `postinstall` hook. For pnpm, also allowlist the coordinator's postinstall:
 
 ```json
 {
@@ -105,7 +105,7 @@ Example queries:
 - *"kurze Slack-Ankündigung ans HMKG team auf deutsch: Pipeline CI-383 ist grün"*
 - *"drei-satz blurb auf deutsch fürs internal-wiki über das MeyerBaselineBundle"*
 
-The skill does **not** trigger for commit messages, MR/PR descriptions, release notes (all English at Netresearch and most agencies delivering customer projects), conversational chat replies, single-word acknowledgements, or English artifacts that happen to contain German identifiers.
+The skill does **not** trigger for commit messages, MR/PR descriptions, release notes (all English at Lufox and most agencies delivering customer projects), conversational chat replies, single-word acknowledgements, or English artifacts that happen to contain German identifiers.
 
 ## Structure
 
@@ -126,7 +126,7 @@ skills/german-technical-writing/
 
 ## Contributing
 
-Issues and pull requests welcome at <https://github.com/netresearch/german-technical-writing-skill/issues>.
+Issues and pull requests welcome at <https://github.com/lufox-digital/german-technical-writing-skill/issues>.
 
 When proposing new anti-pattern entries or lexicon additions, please include:
 
@@ -148,7 +148,7 @@ The repository ships no executable code: the skill is Markdown prose plus `evals
 | `validate-evals.sh` | Structure of every eval in `evals/evals.json`; for evals that carry `samples`, each assertion is run against `samples.passing` (must be accepted) and `samples.failing` (each failing sample must be rejected by at least one assertion) | `eval-validate.yml` (Eval Validation) |
 | AGENTS.md checks | AGENTS.md exists, has at most 150 lines, and every relative link in it points to an existing file (external links are not checked) | `harness-verify.yml` (Harness Verification) |
 
-All four run on pull requests; Harness Verification runs only for pull requests to `main`. The validators come from [netresearch/skill-repo-skill](https://github.com/netresearch/skill-repo-skill) at `main`.
+All four run on pull requests; Harness Verification runs only for pull requests to `main`. The validators come from [netresearch/skill-repo-skill](https://github.com/lufox-digital/skill-repo-skill) at `main`.
 
 Run them locally:
 
@@ -156,7 +156,7 @@ Run them locally:
 pre-commit install --install-hooks   # once; most Skill Validation checks, markdownlint on every *.md (CI: root files only)
 pre-commit run --all-files
 
-git clone https://github.com/netresearch/skill-repo-skill.git /tmp/skill-repo-skill
+git clone https://github.com/lufox-digital/skill-repo-skill.git /tmp/skill-repo-skill
 bash /tmp/skill-repo-skill/skills/skill-repo/scripts/validate-skill.sh .
 bash /tmp/skill-repo-skill/skills/skill-repo/scripts/validate-evals.sh skills/german-technical-writing/evals/evals.json
 ```
@@ -169,11 +169,11 @@ A new eval, or an eval whose assertions change, needs `samples.passing`: in pull
 
 This repository follows the Lufox organisation policies:
 
-- [Governance](https://github.com/netresearch/.github/blob/main/GOVERNANCE.md): who owns and maintains the project, the roles, how decisions and disputes are settled.
-- [Roadmap](https://github.com/netresearch/.github/blob/main/ROADMAP.md): planned and excluded work for the coming year.
-- [Handling of dependency and code analysis findings](https://github.com/netresearch/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings): thresholds, deadlines and exceptions for dependency and static-analysis findings.
-- [Secret management](https://github.com/netresearch/.github/blob/main/SECURITY.md#secret-management): how CI and release credentials are stored, accessed and rotated.
-- [Access roster](https://github.com/netresearch/.github/blob/main/docs/access-roster.md): the people and teams with admin, maintain and write access to this repository.
+- [Governance](https://github.com/lufox-digital/.github/blob/main/GOVERNANCE.md): who owns and maintains the project, the roles, how decisions and disputes are settled.
+- [Roadmap](https://github.com/lufox-digital/.github/blob/main/ROADMAP.md): planned and excluded work for the coming year.
+- [Handling of dependency and code analysis findings](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#handling-of-dependency-and-code-analysis-findings): thresholds, deadlines and exceptions for dependency and static-analysis findings.
+- [Secret management](https://github.com/lufox-digital/.github/blob/main/SECURITY.md#secret-management): how CI and release credentials are stored, accessed and rotated.
+- [Access roster](https://github.com/lufox-digital/.github/blob/main/docs/access-roster.md): the people and teams with admin, maintain and write access to this repository.
 
 Checks that run on pull requests here: Skill Validation (`lint.yml`) and Eval Validation (`eval-validate.yml`) on every pull request; for pull requests to `main` also Betterleaks secret scanning, zizmor workflow analysis, dependency review, Composer Audit with an Opengrep static-analysis scan (all `security.yml`), Harness Verification (`harness-verify.yml`) and Template Drift (`check-template-drift.yml`).
 
